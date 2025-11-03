@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<canvas id="matrixBackground"></canvas>
+
+<div class="container">
+<h1 class="glow-title">MOBILE SERVICE PORTAL</h1>
+<h2>Login</h2>
+<form action="login.php" method="POST">
+<input type="text" name="username" placeholder="Username" required>
+<input type="password" name="password" placeholder="Password" required>
+<select name="role" required>
+<option value="">Select Role</option>
+<option value="user">User</option>
+<option value="admin">Admin</option>
+</select>
+<button type="submit">Login</button>
+</form>
+</div>
+
+<script src="matrix.js"></script>
+
+</body>
+</html>
